@@ -6,6 +6,9 @@ Tasks: Figure out what the User wants.
 Intents:
 - RedirectTransportation
 - RedirectLodging
+- WhatIsLeap
+- WhereIsLeap
+
 When any of these Intents are triggered, they should pass the task onto the corresponding bot.
 It can also answer hard coded questions as well. (`How much does LEAP pay?`)
 
